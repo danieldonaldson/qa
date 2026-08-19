@@ -1,6 +1,6 @@
 {
   "host": {
-    "provider": "forgejo-tea",
+    "provider": "github-gh",
     "login": "triage-agent"
   },
   "skills": {
